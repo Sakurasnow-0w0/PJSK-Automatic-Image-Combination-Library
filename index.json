@@ -1,5 +1,5 @@
 {
- "updated": 1795969741242,
+ "updated": 1796012518117,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -6368,73 +6368,73 @@
   },
   "9": {
    "cfg": "c854fcf2",
-   "at": 1795969723760,
+   "at": 1796012499605,
    "n": 21,
-   "now": 2,
-   "future": 19,
+   "now": 0,
+   "future": 21,
    "spoiler": 5,
    "safe": {
-    "path": "charpage/9/safe.jpg?v=1795969723760",
-    "h": "760df1dd0cc8",
+    "path": "charpage/9/safe.jpg?v=1796012499605",
+    "h": "9f016af039e3",
     "n": 16
    },
    "full": {
-    "path": "charpage/9/full.jpg?v=1795234916399",
-    "h": "ace3b23fe45f",
+    "path": "charpage/9/full.jpg?v=1796012499605",
+    "h": "6ba67e3f2fa0",
     "n": 21
    }
   },
   "10": {
    "cfg": "c854fcf2",
-   "at": 1795969729115,
+   "at": 1796012505894,
    "n": 22,
-   "now": 2,
-   "future": 20,
+   "now": 0,
+   "future": 22,
    "spoiler": 6,
    "safe": {
-    "path": "charpage/10/safe.jpg?v=1795234919504",
-    "h": "892f50a7ccb6",
+    "path": "charpage/10/safe.jpg?v=1796012505894",
+    "h": "5f6310e6de66",
     "n": 16
    },
    "full": {
-    "path": "charpage/10/full.jpg?v=1795969729115",
-    "h": "bda75072e76e",
+    "path": "charpage/10/full.jpg?v=1796012505894",
+    "h": "34c76f4a0671",
     "n": 22
    }
   },
   "11": {
    "cfg": "c854fcf2",
-   "at": 1795969733294,
+   "at": 1796012510642,
    "n": 25,
-   "now": 2,
-   "future": 23,
+   "now": 0,
+   "future": 25,
    "spoiler": 7,
    "safe": {
-    "path": "charpage/11/safe.jpg?v=1795234921246",
-    "h": "784e070a2041",
+    "path": "charpage/11/safe.jpg?v=1796012510642",
+    "h": "5c8981a40294",
     "n": 18
    },
    "full": {
-    "path": "charpage/11/full.jpg?v=1795969733294",
-    "h": "45d6ec6d9e30",
+    "path": "charpage/11/full.jpg?v=1796012510642",
+    "h": "d9bb99520a93",
     "n": 25
    }
   },
   "12": {
    "cfg": "c854fcf2",
-   "at": 1795969737517,
+   "at": 1796012515478,
    "n": 24,
-   "now": 2,
-   "future": 22,
+   "now": 0,
+   "future": 24,
    "spoiler": 8,
    "safe": {
-    "path": "charpage/12/safe.jpg?v=1795234923078",
-    "h": "ca1ae640cdf8",
+    "path": "charpage/12/safe.jpg?v=1796012515478",
+    "h": "4475c2efff01",
     "n": 16
    },
    "full": {
-    "path": "charpage/12/full.jpg?v=1795969737517",
-    "h": "24d07e55c621",
+    "path": "charpage/12/full.jpg?v=1796012515478",
+    "h": "c591547e0709",
     "n": 24
    }
   },
