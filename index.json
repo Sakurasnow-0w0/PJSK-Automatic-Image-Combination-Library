@@ -1,5 +1,5 @@
 {
- "updated": 1796055685503,
+ "updated": 1796055744227,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -6290,10 +6290,10 @@
  "char_card_page": {
   "1": {
    "cfg": "c854fcf2",
-   "at": 1795494095592,
+   "at": 1796055738297,
    "n": 21,
-   "now": 0,
-   "future": 21,
+   "now": 3,
+   "future": 18,
    "spoiler": 5,
    "safe": {
     "path": "charpage/1/safe.jpg?v=1795234909370",
@@ -6301,35 +6301,35 @@
     "n": 16
    },
    "full": {
-    "path": "charpage/1/full.jpg?v=1795494095592",
-    "h": "666c2a3bcb63",
+    "path": "charpage/1/full.jpg?v=1796055738297",
+    "h": "279bc6bdb337",
     "n": 21
    }
   },
   "2": {
    "cfg": "c854fcf2",
-   "at": 1795494096975,
+   "at": 1796055739797,
    "n": 21,
-   "now": 0,
-   "future": 21,
+   "now": 3,
+   "future": 18,
    "spoiler": 5,
    "safe": {
-    "path": "charpage/2/safe.jpg?v=1795494096975",
-    "h": "2f5018914ce8",
+    "path": "charpage/2/safe.jpg?v=1796055739797",
+    "h": "15daab8a2534",
     "n": 16
    },
    "full": {
-    "path": "charpage/2/full.jpg?v=1795494096975",
-    "h": "4539e3b3c528",
+    "path": "charpage/2/full.jpg?v=1796055739797",
+    "h": "a93d623f6e34",
     "n": 21
    }
   },
   "3": {
    "cfg": "c854fcf2",
-   "at": 1795494098686,
+   "at": 1796055741751,
    "n": 21,
-   "now": 0,
-   "future": 21,
+   "now": 3,
+   "future": 18,
    "spoiler": 4,
    "safe": {
     "path": "charpage/3/safe.jpg?v=1795234912853",
@@ -6337,8 +6337,8 @@
     "n": 17
    },
    "full": {
-    "path": "charpage/3/full.jpg?v=1795494098686",
-    "h": "474cdf974d3e",
+    "path": "charpage/3/full.jpg?v=1796055741751",
+    "h": "722b1d5aca10",
     "n": 21
    }
   },
