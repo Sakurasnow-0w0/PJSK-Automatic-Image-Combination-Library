@@ -1,5 +1,5 @@
 {
- "updated": 1796055744227,
+ "updated": 1796271662375,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -472,6 +472,38 @@
    "kind": "ceil",
    "style": "deck_image/5",
    "updated": 1795105275108
+  },
+  "894": {
+   "path": "gacha/894/pu.png",
+   "cards": 3,
+   "total": 3,
+   "kind": "ceil",
+   "style": "deck_image/5",
+   "updated": 1796271657805
+  },
+  "896": {
+   "path": "gacha/896/pu.png",
+   "cards": 5,
+   "total": 4,
+   "kind": "pu",
+   "style": "deck_image/5",
+   "updated": 1796271660083
+  },
+  "899": {
+   "path": "gacha/899/pu.png",
+   "cards": 5,
+   "total": 4,
+   "kind": "pu",
+   "style": "deck_image/5",
+   "updated": 1796271661916
+  },
+  "901": {
+   "path": "gacha/901/pu.png",
+   "cards": 3,
+   "total": 3,
+   "kind": "ceil",
+   "style": "deck_image/5",
+   "updated": 1796271662219
   }
  },
  "gacha_pool": {
