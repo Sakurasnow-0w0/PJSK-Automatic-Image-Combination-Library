@@ -1,5 +1,5 @@
 {
- "updated": 1796271662375,
+ "updated": 1796271695969,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -1541,6 +1541,72 @@
    "style": "pool/7",
    "at": 1796055685377
   },
+  "894": {
+   "path": "gacha/894/pool.jpg",
+   "n": 383,
+   "pu": 3,
+   "limited": 8,
+   "fresh": 21,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271677440
+  },
+  "896": {
+   "path": "gacha/896/pool.jpg",
+   "n": 18,
+   "pu": 4,
+   "limited": 0,
+   "fresh": 0,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271682929
+  },
+  "897": {
+   "path": "gacha/897/pool.jpg",
+   "n": 357,
+   "pu": 6,
+   "limited": 0,
+   "fresh": 6,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271685328
+  },
+  "899": {
+   "path": "gacha/899/pool.jpg",
+   "n": 21,
+   "pu": 4,
+   "limited": 0,
+   "fresh": 0,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271690894
+  },
+  "900": {
+   "path": "gacha/900/pool.jpg",
+   "n": 357,
+   "pu": 6,
+   "limited": 0,
+   "fresh": 5,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271693285
+  },
+  "901": {
+   "path": "gacha/901/pool.jpg",
+   "n": 390,
+   "pu": 3,
+   "limited": 12,
+   "fresh": 24,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271695848
+  },
   "995": {
    "path": "gacha/995/pool.jpg",
    "n": 342,
@@ -1551,6 +1617,28 @@
    "base_th": 28,
    "style": "pool/7",
    "at": 1790051012674
+  },
+  "3011": {
+   "path": "gacha/3011/pool.jpg",
+   "n": 351,
+   "pu": 6,
+   "limited": 0,
+   "fresh": 0,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271672554
+  },
+  "3012": {
+   "path": "gacha/3012/pool.jpg",
+   "n": 351,
+   "pu": 6,
+   "limited": 0,
+   "fresh": 0,
+   "base_n": 351,
+   "base_th": 21,
+   "style": "pool/7",
+   "at": 1796271674850
   },
   "10018": {
    "path": "gacha/10018/pool.jpg",
