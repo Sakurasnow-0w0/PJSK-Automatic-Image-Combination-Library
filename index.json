@@ -1,5 +1,5 @@
 {
- "updated": 1796835569259,
+ "updated": 1796876501684,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -6410,73 +6410,73 @@
  "char_card_page": {
   "1": {
    "cfg": "c854fcf2",
-   "at": 1796055738297,
-   "n": 21,
-   "now": 3,
-   "future": 18,
-   "spoiler": 5,
-   "safe": {
-    "path": "charpage/1/safe.jpg?v=1795234909370",
-    "h": "ef6c8ffbd9d5",
-    "n": 16
-   },
-   "full": {
-    "path": "charpage/1/full.jpg?v=1796055738297",
-    "h": "279bc6bdb337",
-    "n": 21
-   }
-  },
-  "2": {
-   "cfg": "c854fcf2",
-   "at": 1796055739797,
-   "n": 21,
-   "now": 3,
-   "future": 18,
-   "spoiler": 5,
-   "safe": {
-    "path": "charpage/2/safe.jpg?v=1796055739797",
-    "h": "15daab8a2534",
-    "n": 16
-   },
-   "full": {
-    "path": "charpage/2/full.jpg?v=1796055739797",
-    "h": "a93d623f6e34",
-    "n": 21
-   }
-  },
-  "3": {
-   "cfg": "c854fcf2",
-   "at": 1796055741751,
-   "n": 21,
-   "now": 3,
-   "future": 18,
-   "spoiler": 4,
-   "safe": {
-    "path": "charpage/3/safe.jpg?v=1795234912853",
-    "h": "b85bf741c879",
-    "n": 17
-   },
-   "full": {
-    "path": "charpage/3/full.jpg?v=1796055741751",
-    "h": "722b1d5aca10",
-    "n": 21
-   }
-  },
-  "4": {
-   "cfg": "c854fcf2",
-   "at": 1795234914553,
+   "at": 1796876493711,
    "n": 20,
    "now": 0,
    "future": 20,
    "spoiler": 5,
    "safe": {
-    "path": "charpage/4/safe.jpg?v=1795234914553",
-    "h": "dc2a760db49f",
+    "path": "charpage/1/safe.jpg?v=1796876493711",
+    "h": "3f9f22e930d0",
     "n": 15
    },
    "full": {
-    "path": "charpage/4/full.jpg?v=1795234914553",
-    "h": "d178affb4cb8",
+    "path": "charpage/1/full.jpg?v=1796876493711",
+    "h": "638e419cf546",
+    "n": 20
+   }
+  },
+  "2": {
+   "cfg": "c854fcf2",
+   "at": 1796876495468,
+   "n": 21,
+   "now": 0,
+   "future": 21,
+   "spoiler": 5,
+   "safe": {
+    "path": "charpage/2/safe.jpg?v=1796876495468",
+    "h": "a97f1cbb3eff",
+    "n": 16
+   },
+   "full": {
+    "path": "charpage/2/full.jpg?v=1796876495468",
+    "h": "796234bca06f",
+    "n": 21
+   }
+  },
+  "3": {
+   "cfg": "c854fcf2",
+   "at": 1796876497201,
+   "n": 20,
+   "now": 0,
+   "future": 20,
+   "spoiler": 4,
+   "safe": {
+    "path": "charpage/3/safe.jpg?v=1796876497201",
+    "h": "6a51a3899083",
+    "n": 16
+   },
+   "full": {
+    "path": "charpage/3/full.jpg?v=1796876497201",
+    "h": "a990519923d8",
+    "n": 20
+   }
+  },
+  "4": {
+   "cfg": "c854fcf2",
+   "at": 1796876498857,
+   "n": 20,
+   "now": 0,
+   "future": 20,
+   "spoiler": 5,
+   "safe": {
+    "path": "charpage/4/safe.jpg?v=1796876498857",
+    "h": "f790386402fb",
+    "n": 15
+   },
+   "full": {
+    "path": "charpage/4/full.jpg?v=1796876498857",
+    "h": "91d6648e26b2",
     "n": 20
    }
   },
