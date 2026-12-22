@@ -1,5 +1,5 @@
 {
- "updated": 1797826921145,
+ "updated": 1797956511914,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -6614,19 +6614,19 @@
   },
   "23": {
    "cfg": "c854fcf2",
-   "at": 1797826913629,
+   "at": 1797956509971,
    "n": 19,
-   "now": 1,
-   "future": 18,
+   "now": 6,
+   "future": 13,
    "spoiler": 5,
    "safe": {
-    "path": "charpage/23/safe.jpg?v=1797826913629",
-    "h": "c360a6f448b0",
+    "path": "charpage/23/safe.jpg?v=1797956509971",
+    "h": "329a5ef4a4a1",
     "n": 14
    },
    "full": {
-    "path": "charpage/23/full.jpg?v=1797826913629",
-    "h": "4b79e00ae348",
+    "path": "charpage/23/full.jpg?v=1797956509971",
+    "h": "2b3324e50609",
     "n": 19
    }
   },
