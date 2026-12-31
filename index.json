@@ -1,5 +1,5 @@
 {
- "updated": 1798647706791,
+ "updated": 1798690874297,
  "gacha_pu": {
   "771": {
    "path": "gacha/771/pu.png",
@@ -560,6 +560,14 @@
    "kind": "pu",
    "style": "deck_image/5",
    "updated": 1798561272441
+  },
+  "915": {
+   "path": "gacha/915/pu.png",
+   "cards": 3,
+   "total": 3,
+   "kind": "ceil",
+   "style": "deck_image/5",
+   "updated": 1798690874059
   }
  },
  "gacha_pool": {
